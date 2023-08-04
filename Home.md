@@ -1,1 +1,1 @@
-Welcome to the my-SearXNG-Docker-Compose wiki!
+Welcome to the SearXNG-Reworked wiki!
