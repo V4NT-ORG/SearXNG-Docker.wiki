@@ -115,3 +115,9 @@ nginx: configuration file /etc/nginx/nginx.conf test is successful
 If there are no issues, reload using nginx ```-s reload```.
 
 That's it, SearXNG-Reworked should now be running at <http://localhost:8071>.
+
+
+### Advanced Enhancements:
+
+- [Enable Google TCP BBR](https://www.linuxbabe.com/ubuntu/enable-google-tcp-bbr-ubuntu)
+- [Setup Local Resolver: 127.0.0.1](https://www.linuxbabe.com/ubuntu/set-up-local-dns-resolver-ubuntu-20-04-bind9)
