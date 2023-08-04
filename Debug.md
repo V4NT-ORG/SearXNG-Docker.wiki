@@ -1,5 +1,3 @@
-How to access the ```debugging logs```?
-
 To access the ```logs``` of one ```specific container```:
 
 1. SearXNG: ```docker-compose logs -f searxng```
