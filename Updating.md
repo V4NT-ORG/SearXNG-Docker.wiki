@@ -1,4 +1,4 @@
-### Manual:
+### Manual
 
 ```
 docker-compose down
@@ -6,7 +6,7 @@ docker-compose pull
 docker-compose up -d
 ```
 
-### Automatic:
+### Automatic
 ```
 https://github.com/WhateverItWorks/Watchtower
 ```
