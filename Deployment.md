@@ -1,5 +1,13 @@
 The more hosted instances of SearXNG-Reworked we have, the better load will be balanced between them all, leading to a better experience for everyone.
 
+### €⁠20 on [Hetzner Cloud](https://hetzner.cloud/?ref=eLtKhFK70n4h)
+
+
+### Automatic Installs
+```
+https://github.com/WhateverItWorks/Watchtower
+```
+
 ### Pre-requisites
 
 - Server or an always-on computer
