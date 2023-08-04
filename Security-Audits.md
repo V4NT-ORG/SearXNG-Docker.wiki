@@ -1,4 +1,4 @@
-Audit your public or private ```search engine``` to make sure your it is hardened against cyberattacks.
+Audit your public or private ```SearXNG Instance``` to make sure your service is hardened against cyberattacks.
 
 - [Internet.nl](https://internet.nl/site/search.whateveritworks.org/2060148/)
 - [HSTS Preload](https://hstspreload.org/)
