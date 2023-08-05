@@ -2,12 +2,6 @@ The more hosted instances of SearXNG-Reworked we have, the better load will be b
 
 ### €⁠20 on [Hetzner Cloud](https://hetzner.cloud/?ref=eLtKhFK70n4h)
 
-
-### Automatic Installs
-```
-https://github.com/WhateverItWorks/Watchtower
-```
-
 ### Pre-requisites
 
 - Server or an always-on computer
@@ -121,3 +115,4 @@ That's it, SearXNG-Reworked should now be running at <http://localhost:8071>.
 
 - [Enable Google TCP BBR](https://www.linuxbabe.com/ubuntu/enable-google-tcp-bbr-ubuntu)
 - [Setup Local Resolver: 127.0.0.1](https://www.linuxbabe.com/ubuntu/set-up-local-dns-resolver-ubuntu-20-04-bind9)
+- [Automatic Install](https://github.com/WhateverItWorks/Watchtower)
