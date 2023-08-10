@@ -67,9 +67,6 @@ server {
     add_header Cross-Origin-Resource-Policy cross-origin;
     add_header Cross-Origin-Embedder-Policy require-corp;
     add_header Cross-Origin-Opener-Policy unsafe-none;
-    proxy_hide_header Cross-Origin-Opener-Policy;
-    proxy_hide_header Cross-Origin-Resource-Policy;
-    proxy_hide_header Cross-Origin-Embedder-Policy;
     resolver 127.0.0.1;
 
     ssl_trusted_certificate /etc/letsencrypt/live/changethis/chain.pem;
