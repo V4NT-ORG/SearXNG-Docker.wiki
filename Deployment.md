@@ -75,7 +75,7 @@ server {
    
     # disable all logs	
     access_log off;
-    error_log  off;
+    error_log /dev/null crit;
 
             location / {
                 proxy_pass http://localhost:8071;
