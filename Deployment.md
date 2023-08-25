@@ -113,3 +113,4 @@ That's it, SearXNG-Reworked should now be running at <http://localhost:8071>.
 - [Setup Local Resolver: 127.0.0.1](https://www.linuxbabe.com/ubuntu/set-up-local-dns-resolver-ubuntu-20-04-bind9)
 - [Automatic Install](https://github.com/WhateverItWorks/Watchtower)
 - [Setup Public Key Pins](https://thecustomizewindows.com/2016/07/http-public-key-pinning-hpkp-nginx/)
+- [Block a Country with NGINX](https://devcoops.com/block-visitors-by-country-in-nginx/)
